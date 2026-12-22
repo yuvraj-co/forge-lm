@@ -1,0 +1,30 @@
+attention learns which tokens matter most in a sequence.
+models improve when data quality rises faster than scale.
+gradient descent follows the slope of the loss surface.
+a transformer reads context in parallel across every head.
+residual paths carry clean gradients through deep layers.
+tokenization maps raw language into compact integer ids.
+smaller models train fast and reveal every failure mode.
+neural networks compress recurring patterns into weights.
+cosine decay slows learning smoothly near the optimum.
+entropy measures uncertainty in the next predicted token.
+normalization keeps activations steady during training.
+embeddings place related concepts close in vector space.
+sampling with temperature trades precision for novelty.
+validation loss reveals when a model starts memorizing.
+backpropagation applies the chain rule across the graph.
+attention heads specialize in syntax distance and meaning.
+weight decay nudges large weights back toward simplicity.
+key value caching avoids recomputing past token vectors.
+probability distributions guide every generated word.
+curated corpora outperform noisy scrapes at small scale.
+clipping gradients prevents sudden unstable weight jumps.
+positional vectors tell attention where each token sits.
+cross entropy rewards confident correct token predictions.
+deep networks learn features by stacking simple transforms.
+inference runs forward passes without tracking gradients.
+perplexity expresses how surprised a model is by text.
+checkpoints capture weights config and training metrics.
+warm starts help optimization settle without divergence.
+matrix multiplies form the core engine of modern models.
+good experiments change one variable and log the result.

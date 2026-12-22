@@ -1,0 +1,96 @@
+{
+  "config": {
+    "vocab_size": 56,
+    "block_size": 24,
+    "n_embd": 16,
+    "n_head": 4,
+    "n_layer": 1,
+    "mlp_ratio": 2,
+    "init_std": 0.08,
+    "seed": 42
+  },
+  "num_parameters": 4224,
+  "bpe_merges": 24,
+  "train_sequences": 26,
+  "val_sequences": 4,
+  "steps": 90,
+  "final_train_loss": 2.1278,
+  "final_val_loss": 3.6355,
+  "history": [
+    {
+      "step": 1,
+      "train_loss": 4.1026,
+      "val_loss": 4.084,
+      "train_ppl": 60.5,
+      "val_ppl": 59.38,
+      "lr": 0.002778,
+      "grad_norm": 1.1843,
+      "elapsed_s": 0.36
+    },
+    {
+      "step": 15,
+      "train_loss": 3.6872,
+      "val_loss": 3.5965,
+      "train_ppl": 39.93,
+      "val_ppl": 36.47,
+      "lr": 0.024789,
+      "grad_norm": 1.8463,
+      "elapsed_s": 2.42
+    },
+    {
+      "step": 30,
+      "train_loss": 3.1691,
+      "val_loss": 3.5114,
+      "train_ppl": 23.79,
+      "val_ppl": 33.5,
+      "lr": 0.021782,
+      "grad_norm": 1.0652,
+      "elapsed_s": 4.75
+    },
+    {
+      "step": 45,
+      "train_loss": 3.1269,
+      "val_loss": 3.5102,
+      "train_ppl": 22.8,
+      "val_ppl": 33.46,
+      "lr": 0.016132,
+      "grad_norm": 1.4432,
+      "elapsed_s": 7.11
+    },
+    {
+      "step": 60,
+      "train_loss": 2.7156,
+      "val_loss": 3.5913,
+      "train_ppl": 15.11,
+      "val_ppl": 36.28,
+      "lr": 0.009698,
+      "grad_norm": 1.376,
+      "elapsed_s": 9.51
+    },
+    {
+      "step": 75,
+      "train_loss": 2.8878,
+      "val_loss": 3.5857,
+      "train_ppl": 17.95,
+      "val_ppl": 36.08,
+      "lr": 0.004598,
+      "grad_norm": 1.4946,
+      "elapsed_s": 12.01
+    },
+    {
+      "step": 90,
+      "train_loss": 2.1278,
+      "val_loss": 3.6355,
+      "train_ppl": 8.4,
+      "val_ppl": 37.92,
+      "lr": 0.002508,
+      "grad_norm": 1.4659,
+      "elapsed_s": 14.44
+    }
+  ],
+  "samples": {
+    "attention": "attention taruanururoplit",
+    "gradient": "gradientt wids carrntes con",
+    "models": "modelst wers pls ces ws stent"
+  }
+}
